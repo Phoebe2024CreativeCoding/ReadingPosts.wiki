@@ -20,18 +20,18 @@ Create 3 design sketches accommodated by pseudocode:
 First Design: 
 This program will change a white rectangle to a green ellipse every 4 seconds.
 Setup the code(){
-> Create a canvas that is 400 by 400.
-> Make the coordinates of the rectangle in the center. 
+ Create a canvas that is 400 by 400.
+ Make the coordinates of the rectangle in the center. 
 }
 Draw the code(){
-> Set the background as black. 
-> Declare the time “seconds” as a variable.
- > If (seconds is divisible by 4){
-  > Fill the shape underneath as green.
-  > Create an ellipse at the center of the canvas.
+ Set the background as black. 
+ Declare the time “seconds” as a variable.
+ If (seconds is divisible by 4){
+   Fill the shape underneath as green.
+   Create an ellipse at the center of the canvas.
 }Else{
-  > Fill the shape underneath as white.
-  > Create a rectangle at the center of the canvas.
+   Fill the shape underneath as white.
+   Create a rectangle at the center of the canvas.
 }
 Print the current seconds on the screen. 
 }
@@ -43,26 +43,74 @@ This program will make a circle move every five seconds and when the circle is a
 Declare the variables x-coordinate,y-coordinate and the ball’s speed.
 If the ball is not moving, declare it as false.
 Setup the code(){
- > Create a canvas that is WindowWidth by WindowHeight.
- > Let x equal 0;
- > Let y equal the center of the canvas’ height. 
+  Create a canvas that is WindowWidth by WindowHeight.
+  Let x equal 0;
+  Let y equal the center of the canvas’ height. 
 }
 Draw the code(){
-> Set the background as gray. 
-> Declare the time “seconds” as a variable.
-> Create a circle with the variable x and y. 
- > If (seconds is divisible by 5){
-   > Ball will move.
+ Set the background as gray. 
+ Declare the time “seconds” as a variable.
+ Create a circle with the variable x and y. 
+  If (seconds is divisible by 5){
+    Ball will move.
 }Else{
-   > Ball will not move.
+    Ball will not move.
 }
- > If(define ballmove){
-   > The ball will move with a speed of 20 each framerate
+  If(define ballmove){
+    The ball will move with a speed of 20 each framerate
 }
- > if(ball hits the edge of canvas){
-   > The ball will move in the reverse direction 
+  if(ball hits the edge of canvas){
+    The ball will move in the reverse direction 
  }
 }
+[Pseudocode 2](https://editor.p5js.org/Phoebe-PangNYU/full/5D1qSgtaU)
+
+Third Design: 
+This program will make an arc every minute/second/hour and when minutes can be divided by 2, the colors of each arc will reverse. It is a rendition of XinXin’s clock arc. 
+
+Declare colorReverse as false.
+Setup the code(){
+ Create a canvas that is 600 by 600.
+ Let the angles be calculated in degrees.
+
+}
+Draw the code(){
+ Set the background as white. 
+ Declare the time seconds, minutes, and hours.
+ Create a circle with the variable x and y. 
+ Move the coordinates so that the translation is in the center of the canvas.
+ Rotate the arcs clockwise.
+ If (minutes is divisible by 2){
+   colorReverse is false.
+}Else{
+   colorReverse is true.
+
+}
+If( colorReverse defined){
+   There is no stroke
+   Fill light yellow
+   Create small circle
+   Fill dark pink
+   Create an arc that increases per second
+   Fill dark orange 
+   Create arc that increases per minute
+   Fill light orange/yellow 
+   Create arc that increase per hour
+}else{
+   There is no stroke
+   Fill dark pink/orange
+   Create small circle
+   Fill light yellow
+   Create an arc that increases per second
+   Fill orange 
+   Create arc that increases per minute
+   Fill dark orange
+   Create arc that increase per hour
+ }
+}
+[Pseudocode 3](https://editor.p5js.org/Phoebe-PangNYU/full/8eJQk78wU)
+
+
 
 
 
