@@ -21,7 +21,7 @@ I find John Durham Peters's Marvelous Clouds, Chapter: The Times and the Seasons
 
 [Time Exercise 2](https://editor.p5js.org/Phoebe-PangNYU/full/tPQKYZk0S)
 
-**Ideate and brainstorm 3 different ways of tracking time: **
+**Ideate and brainstorm 3 different ways of tracking time:** 
 
 **Brainstorm 1:**
 
