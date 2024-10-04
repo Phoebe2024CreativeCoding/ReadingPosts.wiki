@@ -87,7 +87,7 @@ Draw the code(){
 }
 [Pseudocode 2](https://editor.p5js.org/Phoebe-PangNYU/full/5D1qSgtaU)
 
-**Third Design: **
+**Third Design:**
 This program will make an arc every minute/second/hour, and when the minutes can be divided by 2, the colors of each arc will reverse. It is a rendition of XinXin’s clock arc. 
 
 Declare colorReverse as false.
