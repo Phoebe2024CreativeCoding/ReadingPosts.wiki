@@ -17,7 +17,7 @@ I find John Durham Peters's Marvelous Clouds, Chapter: The Times and the Seasons
 
 [Time Exercise 1](https://editor.p5js.org/Phoebe-PangNYU/full/ZKRwUUPQk)
 
-**Time exercise 2: Mini calendar **
+********Time exercise 2: Mini calendar ********
 
 [Time Exercise 2](https://editor.p5js.org/Phoebe-PangNYU/full/tPQKYZk0S)
 
