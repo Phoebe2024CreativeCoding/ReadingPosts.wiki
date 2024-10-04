@@ -38,7 +38,7 @@ I wanted to track time through the number of minutes it takes to finish a bottle
 
 **Create 3 design sketches accommodated by pseudocode:**
 
-**First Design: **
+**First Design:**
 This program will change a white rectangle to a green ellipse every 4 seconds.
 
 Setup the code(){
