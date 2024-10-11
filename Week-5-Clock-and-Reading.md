@@ -14,3 +14,6 @@ While coding my project, I realized the importance of debugging and problem-solv
 
 Final Project Link: [Creative Clock](https://editor.p5js.org/Phoebe-PangNYU/full/rX3GY9192)
 
+Reading Reflection:
+
+Safiya Umoja Noble’s Algorithms of Oppression is an introduction to how, despite the supposedly neutral world of computing, there is still discrimination amongst its "codes" against minorities. This reading reminds me of another book I’ve read, Nothing About Us Without Us by Sasha Costanza-Chock. The 2017 Google case that Noble mentions is also mentioned in Costanza-Chock's book. Similarly to Costanza-Chock, Noble also writes about the systematic oppression minorities face within the workspace, specifically within the coding systems, such as Google search engine biases. However, while Costanza-Chock primarily focuses on how to combat this inequality through the concept of design justice, Noble emphasizes the algorithmic aspect within each corporation and how the government should implement laws to combat this inequality. Noble also introduces interdisciplinary collaborations amongst experts of multiple disciplines to ensure that human-centered decision making is not lost within the algorithm development process.
