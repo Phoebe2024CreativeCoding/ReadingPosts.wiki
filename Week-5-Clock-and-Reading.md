@@ -12,7 +12,7 @@ assets/e2864b2f-9530-403d-90d8-cb122d6f47f8)
 
 While coding my project, I realized the importance of debugging and problem-solving code within a program. For example, one of the most essential debugging tasks I had to do was to figure out why there was random flickering on the bottle when my water rose. I deleted every single line of code that I did not use; however, the flickering continued. It was only after reviewing the code line by line that I discovered the issue. Also, I learned how to count grids through positions x and y when coding my background bottles with the help of Professor Tega Brian.  
 
-Final Project Link: [Creative Clock](https://editor.p5js.org/Phoebe-PangNYU/full/rX3GY9192)
+Final Project Link: [Creative Clock ](https://editor.p5js.org/Phoebe-PangNYU/sketches/rX3GY9192)
 
 Reading Reflection:
 
