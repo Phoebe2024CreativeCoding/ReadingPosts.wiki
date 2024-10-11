@@ -4,11 +4,9 @@ I first drew a test bottle to test how rectangles can increase only on the y-axi
 
 Some of my progress sketches:
 
-![IMG_5644](https://github.com/user-attachments/assets/6e61c600-5225-46d5-a726-88a3df5b2b20)
-![IMG_5645](https://github.com/user-attachments/assets/220276bb-c683-48af-9e5d-9cdf7d74c02e)
-![IMG_5646](https://github.
-<img width="685" alt="Screenshot 2024-10-11 at 1 53 38 AM" src="https://github.com/user-attachments/assets/2cf6940f-4b6e-4351-a6c4-94e1311143cf">
-com/user-attachments/
+![IMG_5644](https://github.com/user-attachments/assets/7cf48f89-e4bb-42db-aaee-22885ad5fcb1)
+![IMG_5645](https://github.com/user-attachments/assets/d5471057-1513-496f-8e11-da36620de2a2)
+
 <img width="799" alt="Screenshot 2024-10-10 at 7 18 11 PM" src="https://github.com/user-attachments/assets/d14fa958-aa77-47af-a588-0a5f2be268ca">
 assets/e2864b2f-9530-403d-90d8-cb122d6f47f8)
 
