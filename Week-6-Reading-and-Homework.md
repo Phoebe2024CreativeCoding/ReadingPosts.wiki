@@ -4,8 +4,3 @@ This is my first time reading the interface manifesto, and similar to the black 
 
 [Rain Game Final](https://editor.p5js.org/Phoebe-PangNYU/full/jdrzgC7RP)
 
-[Array 1](https://editor.p5js.org/Phoebe-PangNYU/sketches/o6BOlhF3Y)
-
-[Array 2](https://editor.p5js.org/Phoebe-PangNYU/sketches/GZ4-T_rdwX)
-
-[Array Line](https://editor.p5js.org/Phoebe-PangNYU/full/D8epX34pa)
