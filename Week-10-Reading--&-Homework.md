@@ -1,3 +1,9 @@
+Custom Switch: 
+
+I decided to create a custom switch through paper folding. When the paper folds, the LED lights up.
+
+[Video](https://drive.google.com/file/d/1oth7e8cfPgT7OQgQEnotE-a8MKgoQQGz/view?usp=sharing) of the documentation. 
+
 Concept and Plan:
 
 Inspired by the doodle jump game. I want to create a simple game where the player jumps, moves left and right. I plan to use the three buttons on the physical computing sensors to move the player. 
@@ -62,3 +68,8 @@ if(mouseX clicks within the parameters of the right ellipse){
 Player’s x position moves right 
 }
 }
+Reading Reflection:
+
+In the introduction of his book, Hartz explores DIY practices that blend art and design, drawing from his rural Canadian background to highlight the impact of DIY culture—especially DIY electronic art—on society, culture, and politics. He outlines what each chapter will cover and what this book will be about. In my opinion, a critical concept that he explains is the importance of fostering a “DIY mindset.” Hartz encourages artists and creators to engage with the world through hands-on, self-directed experimentation and problem-solving skills. This involves working directly with technology and materials, often outside conventional norms, and embracing the “imperfections” that arise in the artistic process. He suggests that DIY culture can be a form of “protest and critique.” 
+
+I believe this is important because sometimes, as artists, we get so caught up with the end result and its perfection that we forget about the experimentation that comes along with it. Sometimes, we forget that the most creative projects come from creative ways that artists use to repurpose and modify; innovation doesn’t have to come from the most high-tech resources or the most perfect technologies. The DIY mindset/culture allows individuals to shape their own practices and meanings in a deeply personal way. 
