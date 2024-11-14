@@ -1,0 +1,62 @@
+Concept and Plan:
+
+Inspired by the doodle jump game. I want to create a simple game where the player jumps, moves left and right. I plan to use the three buttons on the physical computing sensors to move the player. 
+
+Simple version: [Simple game](https://editor.p5js.org/Phoebe-PangNYU/full/Ze_cGxxuF)
+Pseudo Code: 
+Initialize the variables:
+Define x,y,size of the player
+Define the jump, jump speed and gravity of the game
+Make an array that contains the rectangles of the platform game
+Function setup (){
+Create canvas
+Define the x,y, of the player
+
+}
+
+Function Draw(){
+Set background color
+Draw the platform function
+Draw the player function
+Draw the money function
+Draw the ellipses of the buttons(will use three different buttons to control it)
+If (player is jumping){
+let player jump at jumpspeed and then let jump speed slow down based on the gravity
+}
+if(not jumping){
+Let gravity is true;
+}
+}
+Draw platform collision
+Platform(){
+Draw array of platforms 
+}
+platform collision(){
+For each platform, check if the player’s bottom edge is on top of the platform (indicating a potential collision).
+if(players bottom edge is at or below the platform top and players horizontal position within the platform boundaries){
+Collision is detected
+}
+if(collision is detected){
+Set the y-position to the platform top 
+Stop jump and reset the jump speed
+}
+
+}
+Money(){
+Draw the money 
+}
+Player(){
+Draw the player
+Constrain(player within canvas)
+}
+mousePressed(){
+If (mouseX clicks within the parameters of the left ellipse){
+Player’s x position moves left
+}
+if(mouseX clicks within the parameters of the center ellipse){
+Player’s Y position moves up
+}
+if(mouseX clicks within the parameters of the right ellipse){
+Player’s x position moves right 
+}
+}
