@@ -3,15 +3,17 @@ Concept and Plan:
 Inspired by the doodle jump game. I want to create a simple game where the player jumps, moves left and right. I plan to use the three buttons on the physical computing sensors to move the player. 
 
 Simple version: [Simple game](https://editor.p5js.org/Phoebe-PangNYU/full/Ze_cGxxuF)
+
 Pseudo Code: 
+
 Initialize the variables:
 Define x,y,size of the player
 Define the jump, jump speed and gravity of the game
 Make an array that contains the rectangles of the platform game
+
 Function setup (){
 Create canvas
 Define the x,y, of the player
-
 }
 
 Function Draw(){
