@@ -1,0 +1,1 @@
+[Link to Week 1 Reading ](https://docs.google.com/document/d/1BhwN2e16tdsPoDTbSqfZIHBInX3KQQFjPCwLEB_wEG0/edit?tab=t.0)
